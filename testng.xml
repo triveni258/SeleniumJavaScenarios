@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="All Test Suite">
+
+    <test  name="BrowserInitialization">
+        <classes>
+            <class name="TestScenarios.A_DriverUsage"/>
+        </classes>
+    </test>
+    <test  name="TwoBrowserTesing">
+        <classes>
+            <class name="TestScenarios.B_ifElse"/>
+        </classes>
+    </test>
+    <test  name="TestBrowserTesing">
+        <classes>
+            <class name="TestScenarios.F_StaticDynamicDropdowns"/>
+        </classes>
+    </test>
+
+
+</suite>
